@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>纯裸手办不加马赛克_原比例手办赏析指南_无遮挡收藏手办评测</title>
+<meta name="description" content="纯裸手办不加马赛克专题站，收录原比例无遮挡手办的造型解析、材质工艺、收藏评测与赏析指南，为收藏玩家提供真实还原的选购参考。">
+<meta name="keywords" content="纯裸手办不加马赛克,原比例手办,无遮挡手办,手办收藏,手办赏析">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3b4a8c;
+  --brand-2:#6c5ce7;
+  --accent:#e2607a;
+  --ink:#1f2233;
+  --muted:#5c6178;
+  --line:#dde1ee;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(31,34,51,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  font-size:clamp(15px,1.6vw,16.5px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.container{width:min(1160px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{font-size:clamp(1rem,2.4vw,1.3rem);font-weight:800;letter-spacing:.5px;color:var(--brand)}
+.logo span{color:var(--accent)}
+.nav-toggle{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:.9rem;cursor:pointer}
+.main-nav ul{list-style:none;display:flex;gap:1.4rem;flex-wrap:wrap}
+.main-nav a{font-weight:600;font-size:.94rem;color:var(--ink);padding:.2rem 0;border-bottom:2px solid transparent}
+.main-nav a:hover,.main-nav a:focus{border-bottom-color:var(--accent);text-decoration:none}
+
+/* hero */
+.hero{padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3rem);background:linear-gradient(160deg,#eef0fb 0%,#f9f5fb 55%,#f6f7fc 100%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.6rem,4.2vw,2.6rem);line-height:1.3;letter-spacing:.5px}
+.hero .kicker{display:inline-block;background:var(--brand);color:#fff;font-size:.78rem;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;letter-spacing:1px}
+.hero p{margin-top:1rem;color:var(--muted);max-width:38rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:700;font-size:.94rem;border:2px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-primary{background:var(--brand-2);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:#5b4bd6;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(108,92,231,.35)}
+.btn-ghost{border-color:var(--brand);color:var(--brand);background:transparent}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--brand);color:#fff;text-decoration:none}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure figcaption{font-size:.82rem;color:var(--muted);padding:.6rem .9rem;background:#fff}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.35rem,3vw,1.95rem);line-height:1.35}
+.section-head h2::after{content:"";display:block;width:56px;height:4px;border-radius:2px;background:var(--accent);margin-top:.6rem}
+.section-head p{color:var(--muted);margin-top:.9rem}
+
+/* feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9cff0}
+.card h3{font-size:1.1rem;margin-bottom:.6rem;color:var(--brand)}
+.card p{color:var(--muted);font-size:.94rem}
+.card .tag{display:inline-block;font-size:.75rem;background:#eef0fb;color:var(--brand);padding:.15rem .6rem;border-radius:999px;margin-bottom:.8rem}
+
+/* gallery */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink);padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:all .2s}
+.chip:hover{border-color:var(--brand-2)}
+.chip.active{background:var(--brand-2);border-color:var(--brand-2);color:#fff}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.figure-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.figure-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.figure-card.hidden{display:none}
+.figure-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.figure-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.figure-body h3{font-size:1.02rem}
+.figure-body p{font-size:.88rem;color:var(--muted);flex:1}
+.figure-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.7rem}
+.like-btn{background:none;border:1px solid var(--line);border-radius:999px;padding:.25rem .8rem;font-size:.82rem;cursor:pointer;color:var(--muted);transition:all .2s}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* article list */
+.article-list{display:grid;gap:1.2rem}
+.article-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;display:grid;grid-template-columns:120px 1fr;gap:1.4rem;align-items:start}
+.article-item .date{font-size:.82rem;color:var(--muted);letter-spacing:.5px}
+.article-item h3{font-size:1.08rem;margin-bottom:.5rem}
+.article-item p{color:var(--muted);font-size:.92rem}
+.article-item .thumb{border-radius:12px;overflow:hidden}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.3rem;font-size:1rem;font-weight:700;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink)}
+.faq-q::after{content:"＋";color:var(--brand-2);font-weight:800;transition:transform .25s}
+.faq-item.open .faq-q::after{content:"−"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.94rem;padding:0 1.3rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem}
+
+/* stats strip */
+.stats{background:linear-gradient(120deg,var(--brand) 0%,#4b3fa8 100%);color:#fff;border-radius:var(--radius);padding:2.4rem 1.6rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center}
+.stats strong{display:block;font-size:clamp(1.5rem,3.4vw,2.1rem);color:#ffd9e2}
+.stats span{font-size:.88rem;opacity:.9}
+
+/* footer */
+.site-footer{background:#1f2233;color:#c7cbe0;padding:2.8rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p,.site-footer li{font-size:.88rem;line-height:1.9}
+.site-footer ul{list-style:none}
+.site-footer a{color:#c7cbe0}
+.site-footer a:hover,.site-footer a:focus{color:#ffd9e2}
+.footer-bottom{border-top:1px solid #333852;margin-top:2rem;padding-top:1.2rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + top */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{position:fixed;right:1.4rem;bottom:1.4rem;background:var(--brand-2);color:#fff;border:0;border-radius:50%;width:46px;height:46px;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .3s;z-index:60}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:#5b4bd6}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3,.gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:0;padding:.6rem 0}
+  .main-nav li{border-bottom:1px solid var(--line)}
+  .main-nav a{display:block;padding:.9rem 1.4rem}
+  .grid-3,.gallery-grid{grid-template-columns:1fr}
+  .article-item{grid-template-columns:1fr}
+  .article-item .thumb{max-height:180px}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">纯裸手办<span>不加马赛克</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">专题解读</a></li>
+        <li><a href="#gallery">藏品赏析</a></li>
+        <li><a href="#craft">工艺解析</a></li>
+        <li><a href="#articles">评测资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="kicker">原比例 · 无遮挡 · 真实还原</span>
+        <h1>纯裸手办不加马赛克：还原角色本真的原比例手办赏析</h1>
+        <p>围绕“纯裸手办不加马赛克”这一收藏取向，我们聚焦原比例造型、皮肤质感与结构工艺，用不打码的高清视图呈现角色原有的线条与神态，为收藏玩家提供可信的赏析与选购参考。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">进入藏品赏析</a>
+          <a class="btn btn-ghost" href="#craft">了解工艺细节</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=900&q=70" alt="原比例无遮挡手办的原型展示与造型赏析" loading="lazy" width="900" height="600">
+        <figcaption>原比例手办原型展示 · 造型比例与体态是赏析的第一要素</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 专题解读 -->
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <h2>专题解读：为什么玩家追求纯裸手办不加马赛克</h2>
+        <p>克制而真实的呈现方式，让收藏者得以完整观察角色造型、肌肉走向与服饰细节。以下从审美、工艺与收藏三个角度拆解这一取向的价值。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">审美取向</span>
+          <h3>完整造型的观赏性</h3>
+          <p>纯裸手办不加马赛克强调对角色原始造型的完整呈现。人物比例、体态曲线与肌肉起伏是雕塑语言的核心，遮挡会切断视觉连续性，让原型的张力被削弱。收藏者更愿意看到未经处理的完整视图，以判断雕师对结构的理解深度。</p>
+        </article>
+        <article class="card">
+          <span class="tag">工艺判断</span>
+          <h3>细节与涂装的透明度</h3>
+          <p>不打码的高清视图能直接暴露分模线、涂装过渡与皮肤渐变处理。原比例无遮挡手办的每个细节都在镜头下，缝隙是否干净、肤色是否自然、光泽是否统一，都成为评判品质的直观依据，也让做工优劣一目了然。</p>
+        </article>
+        <article class="card">
+          <span class="tag">收藏价值</span>
+          <h3>原比例带来的现场感</h3>
+          <p>1/6 至 1/4 的原比例手办在体积与重量上更接近真实观感。配合无遮挡展示，收藏者能获得更强的空间在场感。搭配亚克力柜与侧向光源，纯裸手办不加马赛克的陈列效果往往成为整个收藏区域的视觉中心。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 藏品赏析 + 筛选与点赞 -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <h2>藏品赏析：原比例无遮挡手办精选</h2>
+        <p>按题材筛选，查看不同系列的原比例手办赏析。点击标签可过滤视图，点击爱心可为你喜欢的作品点赞。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="题材筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="fantasy">幻想系</button>
+        <button class="chip" data-filter="urban">都市系</button>
+        <button class="chip" data-filter="history">古风系</button>
+      </div>
+      <div class="gallery-grid" id="galleryGrid">
+        <article class="figure-card" data-cat="fantasy">
+          <img src="https://images.unsplash.com/photo-1618331835717-801e976710b2?auto=format&fit=crop&w=700&q=70" alt="幻想系原比例无遮挡手办的站姿造型与服饰层次" loading="lazy" width="700" height="525">
+          <div class="figure-body">
+            <h3>星海祭司 · 1/6 原比例</h3>
+            <p>幻想系代表作，长袍由肩部自然垂落，布料褶皱与身体结构相互呼应。无遮挡视角下，肩颈到腰线的过渡清晰可见，是判断雕师比例控制力的样板作品。</p>
+            <div class="figure-meta">
+              <span>原型：手工雕刻</span>
+              <button class="like-btn" data-count="128">♡ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="figure-card" data-cat="urban">
+          <img src="https://images.unsplash.com/photo-1558636508-e0db3814bd1d?auto=format&fit=crop&w=700&q=70" alt="都市系原比例手办的坐姿与肤色涂装细节" loading="lazy" width="700" height="525">
+          <div class="figure-body">
+            <h3>午后阳台 · 1/7 都市系列</h3>
+            <p>都市生活题材，重点在坐姿重心与腿部支撑。纯裸手办不加马赛克的呈现方式让肤色渐变与阴影涂装过渡完整可见，适合近距离欣赏涂装层次。</p>
+            <div class="figure-meta">
+              <span>涂装：多层渐变</span>
+              <button class="like-btn" data-count="96">♡ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="figure-card" data-cat="history">
+          <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=70" alt="古风系原比例手办的衣纹垂坠与体态比例" loading="lazy" width="700" height="525">
+          <div class="figure-body">
+            <h3>月下归人 · 1/6 古风系列</h3>
+            <p>古风服饰的层次复杂，披帛与衣摆的空间关系考验造型设计。原比例无遮挡手办更便于观察衣纹走向与人体结构的贴合度，收藏与展示价值兼具。</p>
+            <div class="figure-meta">
+              <span>材质：PVC + 树脂</span>
+              <button class="like-btn" data-count="154">♡ <span>154</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="figure-card" data-cat="fantasy">
+          <img src="https://images.unsplash.com/photo-1608889175123-8ee362201f81?auto=format&fit=crop&w=700&q=70" alt="幻想系精灵主题原比例手办的姿态与光影表现" loading="lazy" width="700" height="525">
+          <div class="figure-body">
+            <h3>林间精灵 · 1/7 幻想系列</h3>
+            <p>动态姿势的重心处理是这款作品的亮点。纯裸手办不加马赛克让姿态线条完整延续，搭配背光陈列能突出轮廓与体积感，适合入门玩家的第一件原比例藏品。</p>
+            <div class="figure-meta">
+              <span>高度：约 25cm</span>
+              <button class="like-btn" data-count="87">♡ <span>87</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="figure-card" data-cat="urban">
+          <img src="https://images.unsplash.com/photo-1524634126442-357e0eac3c14?auto=format&fit=crop&w=700&q=70" alt="都市泳装题材原比例手办的肤色与曲线表现" loading="lazy" width="700" height="525">
+          <div class="figure-body">
+            <h3>夏日海岸 · 1/6 都市系列</h3>
+            <p>泳装题材对肤色层次要求极高。无遮挡手办的呈现方式让身体大面积涂装的均匀度完全暴露，是检验工厂喷涂水平与品控稳定性的实用参照。</p>
+            <div class="figure-meta">
+              <span>肤色：三色过渡</span>
+              <button class="like-btn" data-count="203">♡ <span>203</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="figure-card" data-cat="history">
+          <img src="https://images.unsplash.com/photo-1580480055273-228ff5388ef8?auto=format&fit=crop&w=700&q=70" alt="古风舞者原比例手办的动势与裙摆细节" loading="lazy" width="700" height="525">
+          <div class="figure-body">
+            <h3>霓裳一曲 · 1/7 古风系列</h3>
+            <p>以舞蹈瞬间为灵感，裙摆在空中凝固。原比例无遮挡手办更易观察动势与人体轴线的协调，底座与主体的支撑结构也值得收藏者细细研究。</p>
+            <div class="figure-meta">
+              <span>底座：仿石纹</span>
+              <button class="like-btn" data-count="64">♡ <span>64</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 工艺解析 -->
+  <section id="craft">
+    <div class="container">
+      <div class="section-head">
+        <h2>工艺解析：原比例手办的成型与涂装要点</h2>
+        <p>一件合格的原比例无遮挡手办，从原型到量产要经历多个关键步骤。理解这些环节，才能在赏析时看懂细节差异。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">01 原型</span>
+          <h3>泥稿与比例校准</h3>
+          <p>原型师先用油泥塑造体块，再逐步细化。原比例手办的难点在于比例校准：头身比、四肢长度与重心都必须经得起多角度观察。纯裸手办不加马赛克的展示需求，也促使原型师在关节与肌肉衔接处投入更多时间。</p>
+        </article>
+        <article class="card">
+          <span class="tag">02 拆件</span>
+          <h3>分模线与接缝控制</h3>
+          <p>拆件方案决定了接缝位置与后期修整难度。无遮挡手办对身体表面的完整性要求更高，分模线常被安排在服饰边缘或阴影区域，以降低视觉影响。赏析时可留意腰部、肩部与腿部的接缝处理是否干净。</p>
+        </article>
+        <article class="card">
+          <span class="tag">03 涂装</span>
+          <h3>肤色渐变与光泽统一</h3>
+          <p>肤色通常由底色、阴影色与高光三层叠加完成。纯裸手办不加马赛克对涂装均匀度的检验尤为直接，喷笔的雾化效果、阴影位置与整体光泽是否一致，都会在无遮挡视图下一览无余。</p>
+        </article>
+        <article class="card">
+          <span class="tag">04 组装</span>
+          <h3>支撑结构与稳定性</h3>
+          <p>原比例手办自重较大，内部多采用金属柱支撑。重心偏移或底座接触面过小都会影响长期陈列的稳定。收藏前确认支撑点分布，是避免倾倒与断裂的实用经验。</p>
+        </article>
+        <article class="card">
+          <span class="tag">05 保管</span>
+          <h3>光照与温湿控制</h3>
+          <p>长期直射光会加速涂层老化，湿度过高易导致色移。建议使用防紫外线亚克力柜，保持 45%～55% 相对湿度，并定期用软毛刷除尘，让纯裸手办不加马赛克的展示效果长期稳定。</p>
+        </article>
+        <article class="card">
+          <span class="tag">06 拍摄</span>
+          <h3>无遮挡视图的布光方法</h3>
+          <p>侧逆光能强化轮廓，柔光箱可弱化表面瑕疵。拍摄原比例无遮挡手办时，避免正面硬闪光，用两盏柔光灯夹光配合白色反光板，能更真实地还原肤色与材质质感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section aria-label="收藏数据概览">
+    <div class="container">
+      <div class="stats">
+        <div><strong>320+</strong><span>原比例手办赏析样本</span></div>
+        <div><strong>48</strong><span>合作原型工作室</span></div>
+        <div><strong>1/4–1/7</strong><span>主流原比例区间</span></div>
+        <div><strong>96.5%</strong><span>收藏者关注细节还原</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评测资讯 -->
+  <section id="articles">
+    <div class="container">
+      <div class="section-head">
+        <h2>评测资讯：原比例无遮挡手办观察笔记</h2>
+        <p>结合近期收藏社区讨论，整理与纯裸手办不加马赛克相关的评测评析与选购思路。</p>
+      </div>
+      <div class="article-list">
+        <article class="article-item">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1587653263995-422546a7a569?auto=format&fit=crop&w=300&q=70" alt="原比例手办近距离赏析与细节观察" loading="lazy" width="300" height="300"></div>
+          <div>
+            <div class="date">2026-11-28 · 赏析笔记</div>
+            <h3>原比例无遮挡手办的三个观察角度</h3>
+            <p>赏析纯裸手办不加马赛克的作品，建议从正面、四分之三侧与背面三个角度依次观察：正面看整体比例与神态，四分之三侧看体块衔接与阴影过渡，背面看服饰收口与支撑结构。三视图对照能显著提升判断的准确性，也更容易发现量产与样品之间的差异。</p>
+          </div>
+        </article>
+        <article class="article-item">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1616627561950-9f746e330187?auto=format&fit=crop&w=300&q=70" alt="手办涂装细节与表面质感特写" loading="lazy" width="300" height="300"></div>
+          <div>
+            <div class="date">2026-11-16 · 工艺观察</div>
+            <h3>肤色涂装的分水岭：从三层渐变说起</h3>
+            <p>很多收藏者在拿到无遮挡手办后，最先关注的就是肤色。成熟的量产涂装会在大面积区域保持均匀，在关节和转折处自然加深阴影。纯裸手办不加马赛克的展示需求，实际上推动了工厂在喷涂工序上增加抽检环节，这对普通收藏者是利好。</p>
+          </div>
+        </article>
+        <article class="article-item">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1611605698335-8b1569810432?auto=format&fit=crop&w=300&q=70" alt="手办展示柜中的原比例收藏陈列" loading="lazy" width="300" height="300"></div>
+          <div>
+            <div class="date">2026-10-30 · 陈列指南</div>
+            <h3>原比例手办的柜内陈列与层次布局</h3>
+            <p>原比例无遮挡手办体积较大，陈列时建议按身高分组，前排低、后排高，避免互相遮挡。灯光以侧向 45 度柔光为主，柜内背景选择低饱和灰蓝色，可让肤色与服饰层次更突出。定期调整摆位，也能保持收藏空间的新鲜感。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>常见问答</h2>
+        <p>关于原比例手办与无遮挡赏析，收藏者最常提出的几个问题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">纯裸手办不加马赛克指的是什么？</button>
+          <div class="faq-a"><p>这是一种赏析与展示方式：以完整、无遮挡的视图呈现原比例手办的造型、体态与涂装细节，方便收藏者判断比例结构、肤色层次与做功水平，本质上强调的是真实还原与细节可见。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">原比例手办常见的比例有哪些？</button>
+          <div class="faq-a"><p>主流为 1/6 与 1/7，高度大约在 22 至 28 厘米之间；1/4 属于大比例，体积和重量明显增加，对陈列空间与支撑结构的要求更高。新手可从 1/7 入手，兼顾细节与摆放便利。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断无遮挡手办的涂装质量？</button>
+          <div class="faq-a"><p>观察三点：大面积肤色是否均匀、转折处阴影是否自然、整体光泽是否一致。再用侧光检查是否有溢色与颗粒感。纯裸手办不加马赛克的视图之所以有参考价值，就在于它把这些问题直接呈现出来。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏展示需要注意哪些保管细节？</button>
+          <div class="faq-a"><p>避免阳光直射，控制湿度在 45%～55%，使用防紫外线亚克力柜，并定期用软毛刷除尘。搬动时托住底座与主体支撑点，避免只握持手臂或配件受力。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>纯裸手办不加马赛克</h3>
+        <p>专注原比例无遮挡手办的造型赏析、工艺解析与收藏评测，为玩家提供真实、可参考的收藏视角。内容持续更新，欢迎收藏本页作为你的赏析手册。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">专题解读</a></li>
+          <li><a href="#gallery">藏品赏析</a></li>
+          <li><a href="#craft">工艺解析</a></li>
+          <li><a href="#articles">评测资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>收藏提示</h3>
+        <ul>
+          <li>理性收藏，量力而行</li>
+          <li>优先选择正规渠道</li>
+          <li>注意陈列环境与湿度</li>
+          <li>保留包装便于养护搬运</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 纯裸手办不加马赛克 · 原比例手办赏析专题</span>
+      <span>本站为收藏文化内容展示，倡导理性审美与规范收藏</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "纯裸手办不加马赛克",
+  "url": "https://example.com/",
+  "description": "纯裸手办不加马赛克专题站，收录原比例无遮挡手办的造型解析、材质工艺、收藏评测与赏析指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "纯裸手办不加马赛克",
+    "foundingDate": "2026-12-03"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  // 题材筛选
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#galleryGrid .figure-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.classList.toggle('hidden', !ok);
+        if(ok) shown++;
+      });
+      showToast('已筛选：' + chip.textContent + ' · ' + shown + ' 件作品');
+    });
+  });
+
+  // 点赞状态切换
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      n = liked ? n + 1 : n - 1;
+      btn.setAttribute('data-count', n);
+      span.textContent = n;
+      btn.firstChild.textContent = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
